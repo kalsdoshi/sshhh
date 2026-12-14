@@ -1,0 +1,12 @@
+notebook
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nibabel
+ipywidgets
+tensorflow
+streamlit
+nltk
+shap
